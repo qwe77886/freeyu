@@ -5,19 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 104.16.10.56
+  server: 8.47.69.0
   port: 443
   udp: true
   type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
   tls: true
-  servername: jp3.yohototo.top
+  servername: institutes-creativity-cards-affairs.trycloudflare.com
   skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /vl-53580685
     headers:
-      Host: jp3.yohototo.top
+      Host: institutes-creativity-cards-affairs.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
