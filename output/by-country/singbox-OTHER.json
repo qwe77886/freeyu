@@ -4,25 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "8.47.69.0",
+      "server": "cf.0sm.com",
       "server_port": 443,
-      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "vmess.lbw666.dpdns.org",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/vl-53580685",
+        "path": "/ws",
         "headers": {
-          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },

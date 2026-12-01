@@ -5,20 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 8.47.69.0
+  server: cf.0sm.com
   port: 443
   udp: true
-  type: vless
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: vmess.lbw666.dpdns.org
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /vl-53580685
+    path: /ws
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
+      Host: vmess.lbw666.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
