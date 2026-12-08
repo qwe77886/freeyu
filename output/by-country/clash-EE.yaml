@@ -4,30 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇱 智利 (Chile) 01 - xiaohe
-  server: 155.181.43.62
-  port: 60702
+- name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
+  server: 196.198.111.205
+  port: 8443
   udp: true
   type: vless
-  uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU
-    short-id: 1f2519bb96e5589c
-  servername: www.cloudflare.com
+  servername: 6b128932-v4.cervantes.org.uk
+  skip-cert-verify: false
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇱 智利 (Chile) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇱 智利 (Chile) 01 - xiaohe
+  - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaohe
 rules:
 - MATCH,PROXIES
