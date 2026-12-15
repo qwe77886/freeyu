@@ -29,9 +29,9 @@ proxies:
     public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
     short-id: d5ecb7f638c7d229
   servername: 35752dr.es1.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  server: ec5a2bg.es2.hopnode.icu
+  server: 196.196.149.4
   port: 443
   udp: true
   type: vless
@@ -45,14 +45,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: fbff9296e4c2
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  server: 156.226.174.41
-  port: 3232
-  udp: true
-  type: trojan
-  password: afb659e0-ffab-471e-b682-696f8c5b3c47
-  sni: t29.emnode.top
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,7 +53,6 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,6 +61,5 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
 rules:
 - MATCH,PROXIES
